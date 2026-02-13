@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Valentine 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- MUSIC -->
+<audio id="bgm" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- PARTICLES -->
+<div id="particles"></div>
+
+<!-- INTRO -->
+<section class="intro">
+  <div class="card intro-card">
+    <h1 id="nameTitle"></h1>
+    <p>Ada sesuatu buat kamu 😳</p>
+    <button onclick="start()">Buka 💌</button>
+  </div>
+</section>
+
+<!-- STORY 1 -->
+<section id="s1" class="scene">
+  <div class="card">
+    <h2 class="typing"></h2>
+    <p>
+      Aku mungkin nggak sempurna,<br>
+      tapi perasaanku ke kamu nyata.
+    </p>
+    <button onclick="next(1)">👉</button>
+  </div>
+</section>
+
+<!-- STORY 2 -->
+<section id="s2" class="scene">
+  <div class="card">
+    <h2>Kamu Favoritku 💖</h2>
+    <p>
+      Dari banyak hal indah,<br>
+      kamu salah satunya,Ga ada yang lain<br>
+                   cuma kamu
+    </p>
+    <button onclick="next(2)">👉</button>
+  </div>
+</section>
+
+<!-- STORY 3 -->
+<section id="s3" class="scene">
+  <div class="card wide">
+    <h2>Senyum Kamu 📸</h2>
+
+    <div class="gallery">
+      <img src="vira4.jpeg">
+      <img src="vira5.jpeg">
+      <img src="vira6.jpeg">
+      <video muted loop playsinline>
+        <source src="vira1.mp4" type="video/mp4">
+      </video>
+      <video muted loop playsinline>
+        <source src="vira2.mp4" type="video/mp4">
+      </video>
+      <video muted loop playsinline>
+        <source src="vira3.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <button onclick="next(3)">Terakhir 😳</button>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section id="final" class="scene final-screen">
+
+  <!-- FOTO POJOK -->
+  <img src="vira7.jpeg" class="corner tl">
+  <img src="vira8.jpeg" class="corner tr">
+  <img src="vira9.jpeg" class="corner bl">
+  <img src="vira10.jpeg" class="corner br">
+
+  <!-- CARD -->
+  <div class="card final-card">
+    <h2 id="mainText">Mau ga itu apasih namanya intinya itu 💘</h2>
+
+    <div class="choice">
+      <button onclick="answer()">MAU 💖</button>
+      <button onclick="answer()">MAU BANGET 😭</button>
+    </div>
+
+    <p id="finalText" class="hidden">
+      Yeayyyyyy! 🥺💖<br>
+      Mulai sekarang, aku milik kamu.<br>
+      Dan kamu milik aku.
+    </p>
+
+    <button id="saveBtn" class="hidden" onclick="saveMoment()">📸 Simpan Momen</button>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
